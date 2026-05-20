@@ -1,0 +1,11 @@
+@media(min-width:768px){
+
+  .todo-form{
+    padding: 30px;
+  }
+
+  .navbar{
+    padding: 20px 40px;
+  }
+
+}

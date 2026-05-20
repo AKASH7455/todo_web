@@ -1,0 +1,38 @@
+.theme-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.theme-switcher button {
+  flex: 1 1 30%;
+  min-width: 120px;
+  padding: 14px 18px;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  background: white;
+  color: var(--text-light);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.theme-switcher button:hover {
+  background: #f3f4f6;
+}
+
+.active-theme {
+  background: var(--primary-color);
+  color: white;
+  border-color: transparent;
+}
+
+.app.dark .theme-switcher button {
+  background: #111827;
+  color: var(--text-dark);
+  border-color: #334155;
+}
+
+.app.dark .theme-switcher button:hover {
+  background: #1f2937;
+}

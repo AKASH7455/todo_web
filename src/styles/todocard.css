@@ -1,0 +1,80 @@
+.todo-list{
+  margin-top: 30px;
+}
+
+.todo-card{
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 24px;
+
+  margin-bottom: 18px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.todo-left{
+  display: flex;
+  gap: 14px;
+}
+
+.check-btn{
+
+  width: 35px;
+  height: 35px;
+
+  border-radius: 10px;
+
+  border: none;
+
+  background: #e5e7eb;
+
+  cursor: pointer;
+}
+
+.checked{
+  background: var(--primary-color);
+  color: white;
+}
+
+.completed-text{
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.todo-tags{
+
+  display: flex;
+  gap: 10px;
+
+  margin-top: 10px;
+}
+
+.priority-tag,
+.status-tag{
+
+  padding: 6px 12px;
+
+  border-radius: 30px;
+
+  font-size: 13px;
+
+  background: #f3f4f6;
+}
+
+.delete-btn{
+
+  border: none;
+
+  background: transparent;
+
+  font-size: 20px;
+
+  cursor: pointer;
+}

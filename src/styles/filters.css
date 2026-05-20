@@ -1,0 +1,26 @@
+.filters {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filters button {
+  flex: 1 1 30%;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 14px;
+  background: #f3f4f6;
+  color: var(--text-light);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.filters button:hover {
+  background: #e5e7eb;
+}
+
+.active-filter {
+  background: var(--primary-color);
+  color: white;
+}

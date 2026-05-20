@@ -1,0 +1,79 @@
+:root{
+
+  --primary-color: #5B74FF;
+  --secondary-color: #8EA2FF;
+  --accent-color: #FF4FA2;
+
+  --light-bg: #F5F7FF;
+  --dark-bg: #0F172A;
+
+  --card-light: #FFFFFF;
+  --card-dark: #1E293B;
+
+  --text-light: #111827;
+  --text-dark: #F9FAFB;
+
+  --border-color: #D6DCFF;
+
+  --success: #22C55E;
+  --danger: #EF4444;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+
+  font-family: sans-serif;
+
+  background: var(--light-bg);
+
+  color: var(--text-light);
+}
+
+.app {
+  min-height: 100vh;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.app.boys {
+  background: radial-gradient(circle at top left, #e6efff 0%, #eef7ff 100%);
+  color: var(--text-light);
+}
+
+.app.girls {
+  background: radial-gradient(circle at top left, #fff0f8 0%, #fff7f0 100%);
+  color: var(--text-light);
+}
+
+.app.dark {
+  background: #0b1120;
+  color: var(--text-dark);
+}
+
+.app.dark .todo-form,
+.app.dark .todo-card,
+.app.dark .navbar,
+.app.dark .empty-state,
+.app.dark .filters button {
+  background: #111827;
+  color: var(--text-dark);
+}
+
+button,
+input,
+select{
+  font-family: inherit;
+}
+
+.main-container{
+  width: 100%;
+  max-width: 700px;
+
+  margin: auto;
+
+  padding: 20px;
+}
